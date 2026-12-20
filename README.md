@@ -1,6 +1,6 @@
 # Battletech Lance/Star Creator
 
-
+[THIS IS LEGACY CODE. CHECK fandom-generator FOR UP TO DATE VARIANTS.]
 
 
 To be honest here, i have no intent of putting much effort into this README. I prefer putting focuses into my programs, so.
